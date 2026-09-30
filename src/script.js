@@ -483,15 +483,11 @@ document.getElementById("typing-text");
 
 const roles = [
 
-    "Full Stack Developer",
+    "Full Stack Web Developer",
 
     "Backend Developer",
 
-    "Frontend Developer",
-
-    "Python Developer",
-
-    "Software Engineer"
+    "Frontend Developer"
 
 ];
 
